@@ -1,4 +1,4 @@
-![BioSymphony Small Molecules banner](assets/readme-banner-v2.png)
+![BioSymphony Small Molecules — A molecular design skill for AI agents](assets/readme-banner-v3.png)
 
 # BioSymphony Small Molecules
 
